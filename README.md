@@ -27,3 +27,5 @@ Full project specs can be found [here](https://www.theodinproject.com/lessons/no
 ![404 page](https://github.com/thriftymeerkat/odin-basic-informational-site/blob/main/screengrabs/04.png?raw=true)
 
 ---
+
+Live Preview: https://odin-basic-informational-site-production-91adb548.up.railway.app/
