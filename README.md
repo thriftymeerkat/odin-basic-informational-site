@@ -3,3 +3,13 @@
 Introduction project to node.js and basic features.
 
 Full project specs can be found [here](https://www.theodinproject.com/lessons/nodejs-basic-informational-site).
+
+### Screengrabs
+
+![Home page](https://github.com/thriftymeerkat/odin-basic-informational-site/blob/main/screengrabs/01.png?raw=true)
+
+![About page](https://github.com/thriftymeerkat/odin-basic-informational-site/blob/main/screengrabs/02.png?raw=true)
+
+![Contact page](https://github.com/thriftymeerkat/odin-basic-informational-site/blob/main/screengrabs/03.png?raw=true)
+
+![404 page](https://github.com/thriftymeerkat/odin-basic-informational-site/blob/main/screengrabs/04.png?raw=true)
