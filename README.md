@@ -25,5 +25,3 @@ Full project specs can be found [here](https://www.theodinproject.com/lessons/no
 
 **404 Page**
 ![404 page](https://github.com/thriftymeerkat/odin-basic-informational-site/blob/main/screengrabs/04.png?raw=true)
-
----
